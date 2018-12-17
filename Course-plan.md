@@ -1,4 +1,4 @@
-## Teaching plan
+## Teaching plan (preliminary)
 
 Session|Lecture date|Exercise date|Lecturer
 -------|------------|-------------|-------
