@@ -1,5 +1,3 @@
-# Course preparation
-
 ### An overview
 
 In preparing for the course, we advise that you invest significant time exercising your coding skills in Python. Once classes start, we expect that you have a basic understanding of Python and some of its core data science packages. Before the first exercise class begin there will be a mandatory assignment that has to be handed in. This should give you an indication how rusty or how skilled you are.
