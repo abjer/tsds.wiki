@@ -1,7 +1,7 @@
 ## Teaching plan
 
 Session|Lecture date|Exercise date|Lecturer
--------|-----|------------|-------------|-------
+-------|------------|-------------|-------
 #1: Bag and boost|Feb.  4|Feb. 12|ABN
 #2: ANN 1|Feb. 11|Feb. 19|UA
 #3: ANN 2|Feb. 18|Feb. 26|UA
