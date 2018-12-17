@@ -1,0 +1,1 @@
+We will be using Peergrade and Datacamp for evaluation of assignments (more info will follow).
