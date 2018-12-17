@@ -11,7 +11,6 @@ Finally, have a look at the `<> Code` tab (above, left). That's where we will be
 
 Before the course starts we expect that you have [prepared for the course](https://github.com/abjer/tsds/wiki/Course-preparation).
 
-**Course plan (preliminary)**
-
+Take a look at the teaching schedule in the [syllabus](https://github.com/abjer/tsds/wiki/Syllabus) and the [course plan](https://github.com/abjer/tsds/wiki/Course-plan)
 
 
