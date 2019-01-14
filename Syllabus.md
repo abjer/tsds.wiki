@@ -9,11 +9,15 @@ Week 1: bag and boost
 - Raschka 2017, Chapter 7 and Chapter 6 (pp. 203-205)
 
 Week 2: artificial neural networks 1
-- Raschka 2017, Chapter 13
+- Choose between
+    1. Raschka 2017, Chapter 12
+    1. Nielsen 2018, [Chapter 1](http://neuralnetworksanddeeplearning.com/chap1.html)
+    1. 3Blue1Brown's two first videos ([1](https://youtu.be/aircAruvnKk) and [2](https://youtu.be/IHZwWFHWa-w)) on neural networks (**strongly recommended**).
 
 Week 3: artificial neural networks 2
-- ..
-
+- Choose between
+    1. Nielsen 2018, [Chapter 2](http://neuralnetworksanddeeplearning.com/chap2.html)
+    1. 3Blue1Brown's two last videos ([3](https://youtu.be/Ilg3gGewQ5U) and [4](https://youtu.be/tIeHLnjs5U8)) on neural networks (**strongly recommended**).
 
 
 
