@@ -24,6 +24,7 @@ Week 3: artificial neural networks 2
 
 ## Books
 - Raschka, Sebastian, and Vahid Mirjalili. *Python for Machine Learning*, 2nd Ed. Packt Publishing, 2017.
+- Nielsen, Michael. *Neural Networks and Deep Learning*, 2018. Web book available free [here](http://neuralnetworksanddeeplearning.com/)
 - Barabási, Albert-László. *Network science*. Web book avaialable free [here](http://barabasi.com/networksciencebook/). Cambridge university press, 2016.
 - Gimond, Manuel. *Intro to GIS* and Spatial Analysis. Web book available free [here](https://mgimond.github.io/Spatial/index.html). Preprint, 2017.
 - Jurafsky, Dan, and James H. Martin. *Speech and language processing*. Vol. 3. London: Pearson, 2014.
