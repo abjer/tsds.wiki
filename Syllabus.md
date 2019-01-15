@@ -5,20 +5,29 @@ This page contains a list of the readings for each week. Books will only be refe
 ## Literature by session
 
 
-Week 1: bag and boost
+Week 1: *Bagging*, *boosting* and *nested cross validation*
 - Raschka 2017, Chapter 7 and Chapter 6 (pp. 203-205)
 
-Week 2: artificial neural networks 1
-- Choose between
-    1. Raschka 2017, Chapter 12
-    1. Nielsen 2018, [Chapter 1](http://neuralnetworksanddeeplearning.com/chap1.html)
-    1. 3Blue1Brown's two first videos ([1](https://youtu.be/aircAruvnKk) and [2](https://youtu.be/IHZwWFHWa-w)) on neural networks (**strongly recommended**).
+<br>
 
-Week 3: artificial neural networks 2
-- Choose between
-    1. Nielsen 2018, [Chapter 2](http://neuralnetworksanddeeplearning.com/chap2.html)
-    1. 3Blue1Brown's two last videos ([3](https://youtu.be/Ilg3gGewQ5U) and [4](https://youtu.be/tIeHLnjs5U8)) on neural networks (**strongly recommended**).
+Week 2: *Neural networks* and *gradient descent*
+- 3Blue1Brown's two first videos ([1](https://youtu.be/aircAruvnKk) and [2](https://youtu.be/IHZwWFHWa-w)) on neural networks
+    - *Or if you would rather read:*
+        1. Nielsen 2018, [Chapter 1](http://neuralnetworksanddeeplearning.com/chap1.html), or
+        1. Raschka 2017, Chapter 12
 
+<br>
+
+Week 3: *Backpropagation*, *regularization* and *the vanishing gradient problem*
+- 3Blue1Brown's two last videos ([3](https://youtu.be/Ilg3gGewQ5U) and [4](https://youtu.be/tIeHLnjs5U8)) on neural networks.
+    - *Or if you would rather read: Nielsen 2018, [Chapter 2](http://neuralnetworksanddeeplearning.com/chap2.html)*
+- Nielsen 2018, [Chapter 3](http://neuralnetworksanddeeplearning.com/chap3.html)
+- Nielsen 2018, [Chapter 5](http://neuralnetworksanddeeplearning.com/chap5.html)
+
+<br>
+
+Week 4: *Recurrent neural networks*
+- Andrej Karpathy's Stanford [lecture on RNN](https://www.youtube.com/watch?v=yCC09vCHzF8) (or [Justin Johnson's](https://youtu.be/6niqTuYFZLQ) for better video quality)
 
 
 
