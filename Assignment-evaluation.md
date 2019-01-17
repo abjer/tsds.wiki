@@ -1,1 +1,1 @@
-We will be using Peergrade and Datacamp for evaluation of assignments (more info will follow).
+There are five assignments in this course, assignment 0-4. All assignments need to be handed it in and you need to pass at least four of them. More info will follow on how to hand in.
