@@ -24,7 +24,7 @@ Session|Lecture date|Exercise date|Lecturer
 
 Assignment|Due date
 ----------|--------
-Assignment 0: Recap|Feb. 12
+Assignment 0: Recap|Feb. 5
 Assignment 1: Machine learning|Mar. 5
 Assignment 2: Networks|Apr. 2
 Assignment 3: Spatial data|Apr. 16
