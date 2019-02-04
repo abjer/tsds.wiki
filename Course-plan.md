@@ -2,7 +2,7 @@
 
 Session|Lecture date|Exercise date|Lecturer
 -------|------------|-------------|-------
-#1: Bag and boost|Feb.  5|Feb.  6|ABN
+#1: Intro and sampling |Feb.  5|Feb.  6|ABN
 #2: ANN 1|Feb. 12|Feb. 13|UA
 #3: ANN 2|Feb. 19|Feb. 20|UA
 #4: RNNs|Feb. 26|Feb. 27|UA
