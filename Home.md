@@ -4,7 +4,7 @@ Welcome to the course wiki for [Topics in Social Data Science](https://kurser.ku
 
 In the side-bar, there are pages where you can read about other important details of the course, such as general course preparation, the timeline, assignments, evaluation and more. The teaching is scheduled: 
 
-- Lectures: **Tuesday 15-17 in CSS 35-3-13**.
+- Lectures: **Tuesday 15-17 in CSS 35-0-12**.
 - Exercises: **Wednesday 8-10 in CSS  2-1-36**.
 
 Finally, have a look at the `<> Code` tab (above, left). That's where we will be sharing all the files used in the course, which includes exercises and assignments mostly.
