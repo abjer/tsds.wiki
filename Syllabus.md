@@ -26,14 +26,20 @@ Week 3: *Backpropagation*, *regularization* and *the vanishing gradient problem*
 
 <br>
 
-Week 4: *Recurrent neural networks*
-- Andrej Karpathy's Stanford [lecture on RNN](https://www.youtube.com/watch?v=yCC09vCHzF8) (or [Justin Johnson's](https://youtu.be/6niqTuYFZLQ) for better video quality)
-
+Week 4: *Deep learning (CNN and RNN)*
+- On Convolutional Neural Networks:
+    - *Reading*: Nielsen 2018, [Chapter 6](http://neuralnetworksanddeeplearning.com/chap6.html)
+    - *Reading*: [cs321n course notes](http://cs231n.github.io/convolutional-networks/) (Stanford). They're extremely good.
+    - *Video*: cs321n course lecture given by [Serena Yeung](https://www.youtube.com/watch?v=bNb2fEVKeEo&list=PL3FW7Lu3i5JvHM8ljYj-zLfQRF3EO8sYv&index=6&t=0s) or [Andrej Karpathy](https://www.youtube.com/watch?v=LxfUGhug-iQ)
+- On Recurrent Neural Networks:
+    - *Reading:* Goodfellow 2016, [Chapter 10](http://www.deeplearningbook.org/contents/rnn.html)
+    - *Video*: cs321n course lecture given by [Justin Johnson](https://youtu.be/6niqTuYFZLQ) or [Andrej Karpathy](https://www.youtube.com/watch?v=yCC09vCHzF8).
 
 
 ## Books
 - Raschka, Sebastian, and Vahid Mirjalili. *Python for Machine Learning*, 2nd Ed. Packt Publishing, 2017.
 - Nielsen, Michael. *Neural Networks and Deep Learning*, 2018. Web book available free [here](http://neuralnetworksanddeeplearning.com/)
+- Goodfellow, Ian, and Bengio, Yoshua, and Courville, Aaron. "Deep Learning". MIT Press, 2016. Web book available free [here](https://www.deeplearningbook.org/).
 - Barabási, Albert-László. *Network science*. Web book avaialable free [here](http://barabasi.com/networksciencebook/). Cambridge university press, 2016.
 - Gimond, Manuel. *Intro to GIS* and Spatial Analysis. Web book available free [here](https://mgimond.github.io/Spatial/index.html). Preprint, 2017.
 - Jurafsky, Dan, and James H. Martin. *Speech and language processing*. Vol. 3. London: Pearson, 2014.
