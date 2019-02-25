@@ -33,6 +33,7 @@ Week 4: *Deep learning (CNN and RNN)*
     - *Video*: cs321n course lecture given by [Serena Yeung](https://www.youtube.com/watch?v=bNb2fEVKeEo&list=PL3FW7Lu3i5JvHM8ljYj-zLfQRF3EO8sYv&index=6&t=0s) or [Andrej Karpathy](https://www.youtube.com/watch?v=LxfUGhug-iQ)
 - On Recurrent Neural Networks:
     - *Reading:* Goodfellow 2016, [Chapter 10](http://www.deeplearningbook.org/contents/rnn.html)
+    - *Reading*: Andrej Karpathy, ["The Unreasonable Effectiveness of Recurrent Neural Networks"](http://karpathy.github.io/2015/05/21/rnn-effectiveness/). It's a great blog post!
     - *Video*: cs321n course lecture given by [Justin Johnson](https://youtu.be/6niqTuYFZLQ) or [Andrej Karpathy](https://www.youtube.com/watch?v=yCC09vCHzF8).
 
 
