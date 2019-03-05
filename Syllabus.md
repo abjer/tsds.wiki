@@ -36,8 +36,11 @@ Week 4: *Deep learning (CNN and RNN)*
     - *Reading*: Andrej Karpathy, ["The Unreasonable Effectiveness of RNNs"](http://karpathy.github.io/2015/05/21/rnn-effectiveness/). It's a great blog post!
     - *Video*: cs231n course lecture given by [Justin Johnson](https://youtu.be/6niqTuYFZLQ) or [Andrej Karpathy](https://www.youtube.com/watch?v=yCC09vCHzF8).
 
-Week 5: *Networks*
+Week 5: *Networks 1*
 - Barabási 2018, [chapter 1](http://networksciencebook.com/chapter/1) and [chapter 2](http://networksciencebook.com/chapter/2).
+
+Week 6: *Networks 2*
+- Barabási 2018, [chapter 9](http://networksciencebook.com/chapter/9) and [chapter 10](http://networksciencebook.com/chapter/10).
 
 ## Books
 - Raschka, Sebastian, and Vahid Mirjalili. *Python for Machine Learning*, 2nd Ed. Packt Publishing, 2017.
