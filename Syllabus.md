@@ -49,6 +49,15 @@ Week 7: *Networks 3* - peer effects
 - Sacerdote, B., 2011. Peer effects in education: How might they work, how big are they and how much do we know thus far?. In Handbook of the Economics of Education (Vol. 3, pp. 249-277). Elsevier.
 - Carrell, S.E., Sacerdote, B.I. and West, J.E., 2013. From natural variation to optimal policy? The importance of endogenous peer group formation. Econometrica, 81(3), pp.855-882.
 
+Week 7: *Networks 4* - network formation
+
+- McPherson, M., Smith-Lovin, L., & Cook, J. M. (2001). *Birds of a feather: Homophily in social networks*. Annual review of sociology, 27(1), 415-444.
+
+- Rivera, M. T., Soderstrom, S. B., & Uzzi, B. (2010). *Dynamics of dyads in social networks: Assortative, relational, and proximity mechanisms*. Annual Review of Sociology, 36, 91-115.
+
+- [Chandrasekhar, A. (2016). Econometrics of network formation. *The Oxford Handbook of the Economics of Networks*.  303-357.](https://web.stanford.edu/~arungc/NetworkFormation.pdf)
+
+
 
 ## Books
 - Raschka, Sebastian, and Vahid Mirjalili. *Python for Machine Learning*, 2nd Ed. Packt Publishing, 2017.
