@@ -58,6 +58,18 @@ Week 8: *Networks 4* - network formation
 - [Chandrasekhar, A. (2016). Econometrics of network formation. *The Oxford Handbook of the Economics of Networks*.  303-357.](https://web.stanford.edu/~arungc/NetworkFormation.pdf)
 
 
+Week 8: *Spatial data 1* - fundamentals
+
+Learn to efficiently use geolocation data. Topics including working spatial shapes (polygons, lines etc.) and methods for storage, manipulation, changing coordinate system, feature extraction as well as plotting data.
+  * *Preparation:* 
+    * Install geo packages with the following command: 
+      * `conda install -c conda-forge geopandas folium -y`
+    * Gimond (2017), read the following chapters/subsections
+      * 1, 2, 3.1.1, 5, 8.2, 8.3, 9, 14.1
+  * Optional inspirational reading:
+    * Good maps: Gimond (2017) chapter 4, 6
+    * Alex Hern in The Guardian on Jan 28, 2018: [*Fitness tracking app Strava gives away location of secret US army bases*](https://www.theguardian.com/world/2018/jan/28/fitness-tracking-app-gives-away-location-of-secret-us-army-bases)
+    * Ali Winston in The Verge on Feb 27, 2018: [*Palantir has secretly been using New Orleans to test its predictive policing technology*](https://www.theverge.com/2018/2/27/17054740/palantir-predictive-policing-tool-new-orleans-nopd)
 
 ## Books
 - Raschka, Sebastian, and Vahid Mirjalili. *Python for Machine Learning*, 2nd Ed. Packt Publishing, 2017.
