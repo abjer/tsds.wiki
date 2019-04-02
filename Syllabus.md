@@ -58,7 +58,7 @@ Week 8: *Networks 4* - network formation
 - [Chandrasekhar, A. (2016). Econometrics of network formation. *The Oxford Handbook of the Economics of Networks*.  303-357.](https://web.stanford.edu/~arungc/NetworkFormation.pdf)
 
 
-Week 8: *Spatial data 1* - fundamentals
+Week 9: *Spatial data 1* - fundamentals
 
 Learn to efficiently use geolocation data. Topics including working spatial shapes (polygons, lines etc.) and methods for storage, manipulation, changing coordinate system, feature extraction as well as plotting data.
   * *Preparation:* 
@@ -70,6 +70,17 @@ Learn to efficiently use geolocation data. Topics including working spatial shap
     * Good maps: Gimond (2017) chapter 4, 6
     * Alex Hern in The Guardian on Jan 28, 2018: [*Fitness tracking app Strava gives away location of secret US army bases*](https://www.theguardian.com/world/2018/jan/28/fitness-tracking-app-gives-away-location-of-secret-us-army-bases)
     * Ali Winston in The Verge on Feb 27, 2018: [*Palantir has secretly been using New Orleans to test its predictive policing technology*](https://www.theverge.com/2018/2/27/17054740/palantir-predictive-policing-tool-new-orleans-nopd)
+    * [Glaeser, E. L., Kincaid, M. S., & Naik, N. (2018). Computer Vision and Real Estate: Do Looks Matter and Do Incentives Determine Looks (No. w25174). National Bureau of Economic Research.](https://www.nber.org/papers/w25174.pdf)
+
+
+Week 10: *Spatial data 2* - methods for identification
+
+- [Black, S. E. (1999). Do better schools matter? Parental valuation of elementary education. The Quarterly Journal of Economics, 114(2), 577-599.](https://doi.org/10.1162/003355399556070)
+- [Baylis, P., Obradovich, N., Kryvasheyeu, Y., Chen, H., Coviello, L., Moro, E., ... & Fowler, J. H. (2018). Weather impacts expressed sentiment. PloS one, 13(4), e0195750.](https://doi.org/10.1371/journal.pone.0195750)
+- Optional, background reading    
+    - [Corrado, L., & Fingleton, B. (2012). Where is the economics in spatial econometrics?. Journal of Regional Science, 52(2), 210-239.](https://doi.org/10.1111/j.1467-9787.2011.00726.x)
+
+
 
 ## Books
 - Raschka, Sebastian, and Vahid Mirjalili. *Python for Machine Learning*, 2nd Ed. Packt Publishing, 2017.
