@@ -12,10 +12,11 @@ Session|Lecture date|Exercise date|Lecturer
 #8: Network 4|Mar. 26|Mar. 27|ABN
 #9: Spatial 1|Apr.  2|Apr.  3|ABN
 #10: Spatial 2|Apr.  9|Apr. 10|ABN
-#11: Text 1|Apr. 16|Apr. 17|SR
-#12: Text 2|Apr. 23|Apr. 24|SR
-#13: Text 3|Apr. 30|May.  1|SR
-#14: Q&A|May.  7|May.  8|ABN
+**EASTER  BREAK**|| |
+#11: Text 1|Apr. 23|Apr. 24|SR
+#12: Text 2|Apr. 30|Apr. 1|SR
+#13: Text 3|May 7|May  8|SR
+#14: Q&A|May  14|May 15|ABN
 
 
 
@@ -27,5 +28,5 @@ Assignment|Due date
 Assignment 0: Recap|Feb. 5
 Assignment 1: Machine learning|Mar. 5
 Assignment 2: Networks|Apr. 2
-Assignment 3: Spatial data|Apr. 16
-Assignment 4: Text as data|May 7
+Assignment 3: Spatial data|Apr. 23
+Assignment 4: Text as data|May 16
