@@ -80,7 +80,7 @@ Week 10: *Spatial data 2* - methods for identification
 - Optional, background reading    
     - [Corrado, L., & Fingleton, B. (2012). Where is the economics in spatial econometrics?. Journal of Regional Science, 52(2), 210-239.](https://doi.org/10.1111/j.1467-9787.2011.00726.x)
 
-* Week 11 (Mar. 22): *Text as Data 1*. [SR] -  fundamentals
+* Week 11 (April. 22): *Text as Data 1*. [SR] -  fundamentals
   * *Preparation:* 
     * Install text processing packages with the following command: 
       * `conda install -c anaconda nltk`
