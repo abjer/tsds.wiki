@@ -80,6 +80,27 @@ Week 10: *Spatial data 2* - methods for identification
 - Optional, background reading    
     - [Corrado, L., & Fingleton, B. (2012). Where is the economics in spatial econometrics?. Journal of Regional Science, 52(2), 210-239.](https://doi.org/10.1111/j.1467-9787.2011.00726.x)
 
+* Week 11 (Mar. 22): *Text as Data 1*. [SR] -  fundamentals
+  * *Preparation:* 
+    * Install text processing packages with the following command: 
+      * `conda install -c anaconda nltk`
+      * `conda install -c conda-forge spacy`
+      * `conda install -c anaconda gensim`
+
+	*Brush-up reading*
+
+	* building regular expressions: https://web.stanford.edu/~jurafsky/slp3/2.pdf
+	* basic operations with strings, text files and webdata (especially chapter 3)
+		* https://www.nltk.org/book/ch01.html
+		* ** https://www.nltk.org/book/ch03.html **
+
+	*Introductory texts*
+	Pick one of the following texts.
+		*"Machine Translation: Mining Text for Social Theory" by James A. Evans and Pedro Aceves: https://www.annualreviews.org/doi/pdf/10.1146/annurev-soc-081715-074206
+		*"Text as Data" Matthew Gentzkow, Bryan T. Kelly and Matt Taddy: https://web.stanford.edu/~gentzkow/research/text-as-data.pdf
+		*"Text as Data: The Promise and Pitfalls of Automatic Content Analysis Methods for Political Texts ": Justin Grimmer and Brandon M. Stewart. https://web.stanford.edu/~jgrimmer/tad2.pdf
+
+
 
 
 ## Books
