@@ -110,7 +110,7 @@ This week we shall discuss how to do good and reliable measurement in text.
 	**Readings**
 	- Blei 2012: "Probabilitic Topic Models"
 	- Nelson 2017: "Computational Grounded Theory: A Methodological Framework"
-	 -(re)read Grimmer and Stewart 2013: "Text as Data: The Promise and Pitfalls of Automatic Content Analysis Methods for Political Texts"
+	- (re)read Grimmer and Stewart 2013: "Text as Data: The Promise and Pitfalls of Automatic Content Analysis Methods for Political Texts"
 
 	**Inspirational**
 	- Large-Scale Computerized Text Analysis in Political Science: Opportunities and Challenges
