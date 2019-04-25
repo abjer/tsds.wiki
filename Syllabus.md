@@ -100,24 +100,22 @@ Week 10: *Spatial data 2* - methods for identification
 		*"Text as Data" Matthew Gentzkow, Bryan T. Kelly and Matt Taddy: https://web.stanford.edu/~gentzkow/research/text-as-data.pdf
 		*"Text as Data: The Promise and Pitfalls of Automatic Content Analysis Methods for Political Texts ": Justin Grimmer and Brandon M. Stewart. https://web.stanford.edu/~jgrimmer/tad2.pdf
 
+
 * Week 11 (April. 29): *Text as Data 2*. [SR] -  Datadriven discovery and measurement
 This week we shall discuss how to do good and reliable measurement in text.
-We will situate this discussion in relation to the many off-the-shelf methods for data mining: and in particular rulebased and lexical approaches and topic modelling.
+	We will situate this discussion in relation to the many off-the-shelf methods for data mining: and in particular rulebased and lexical approaches and topic modelling.
 
-Keywords are *measurement, prototyping, informations extraction, text clustering*
-	
-**Readings**
-- Blei 2012: "Probabilitic Topic Models"
-- Nelson 2017: "Computational Grounded Theory: A Methodological Framework"
- -(re)read Grimmer and Stewart 2013: "Text as Data: The Promise and Pitfalls of Automatic Content Analysis Methods for Political Texts"
+	Keywords are *measurement, prototyping, informations extraction, text clustering*
+		
+	**Readings**
+	- Blei 2012: "Probabilitic Topic Models"
+	- Nelson 2017: "Computational Grounded Theory: A Methodological Framework"
+	 -(re)read Grimmer and Stewart 2013: "Text as Data: The Promise and Pitfalls of Automatic Content Analysis Methods for Political Texts"
 
-**Inspirational**
-- Large-Scale Computerized Text Analysis in Political Science: Opportunities and Challenges
-- Gerlach, Peixoto and Altmann 2018: "A network approach to topic models"
-- Egami et al 2018 preprint: How to Make Causal Inferences Using Texts
-
-
-
+	**Inspirational**
+	- Large-Scale Computerized Text Analysis in Political Science: Opportunities and Challenges
+	- Gerlach, Peixoto and Altmann 2018: "A network approach to topic models"
+	- Egami et al 2018 preprint: How to Make Causal Inferences Using Texts
 ## Books
 - Raschka, Sebastian, and Vahid Mirjalili. *Python for Machine Learning*, 2nd Ed. Packt Publishing, 2017.
 - Nielsen, Michael. *Neural Networks and Deep Learning*, 2018. Web book available free [here](http://neuralnetworksanddeeplearning.com/)
