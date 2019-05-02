@@ -123,12 +123,13 @@ Final session we shall discuss using NLP and supervised learning as measurement 
 		- Wang and MAnning 2012: ["Baselines and Bigrams: Simple, Good Sentiment and Topic Classification"](https://www.aclweb.org/anthology/P12-2018)
 		- Felbo et al. 2017: ["Using millions of emoji occurrences to learn any-domain representationsfor detecting sentiment, emotion and sarcasm"](https://arxiv.org/pdf/1708.00524.pdf)--- Deepmoji
 		- Kiritchenko and Mohammed 2018: ["Examining Gender and Race Bias in Two Hundred Sentiment Analysis Systems"](https://arxiv.org/pdf/1805.04508.pdf)
-	**Inspiration**:
-		State-of-the-art language modelling
+
+**Inspiration**:
+- State-of-the-art language modelling
 		- Devlin et al. 2018: ["BERT: Pre-training of Deep Bidirectional Transformers for Language Understanding"](https://arxiv.org/abs/1810.04805) 
 		- Peters et al. 2017 ["Deep contextualized word representations"](https://arxiv.org/abs/1802.05365) -- ELMO
 		- Howard and Ruder 2018: ["Universal Language Model Fine-tuning for Text Classification"](https://arxiv.org/pdf/1801.06146.pdf)
-		Articles on Bias
+- Articles on Bias
 		- On the issue in the NLP community: Bender and Friedman: ["Data Statements for Natural Language Processing:Toward Mitigating System Bias and Enabling Better Science"](https://openreview.net/pdf?id=By4oPeX9f)
 		- Bolukbasi et al. 2016: "[Man is to woman as computer programmer is to homemaker]"(https://arxiv.org/abs/1607.06520)
 		- Manzini et al. 2019: ["Black is to Criminal as Caucasian is to Police: Detecting and Removing Multiclass Bias in Word Embeddings"](https://arxiv.org/abs/1904.04047)
